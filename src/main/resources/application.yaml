@@ -1,0 +1,17 @@
+langchain4j:
+  dashscope:
+    chat-model:
+      # 你的阿里云 DashScope API Key
+      # 获取地址：https://dashscope.console.aliyun.com/apiKey
+      api-key: "sk-f21b02379e5f483e9c8f244767a9c2c9"
+
+      # 模型名称选择：
+      # - qwen-turbo: 速度快，成本极低（适合测试）
+      # - qwen-plus: 能力均衡（推荐主力使用，相当于 GPT-3.5++/GPT-4 级别）
+      # - qwen-max: 能力最强（适合复杂推理，相当于 GPT-4/4o）
+      # - qwen-long: 适合超长文本（文档分析）
+      model-name: "qwen-plus"
+
+      # 调试配置
+      log-requests: true
+      log-responses: true
